@@ -1,0 +1,43 @@
+name: mizan_app
+description: "ميزان — نموذج واجهات تطبيق إدارة الميزانية الشخصية (Arabic RTL, desktop-first)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/cairo-400.ttf
+          weight: 400
+        - asset: assets/fonts/cairo-600.ttf
+          weight: 600
+        - asset: assets/fonts/cairo-700.ttf
+          weight: 700
+        - asset: assets/fonts/cairo-800.ttf
+          weight: 800
+    - family: Kufi
+      fonts:
+        - asset: assets/fonts/kufi-400.ttf
+          weight: 400
+        - asset: assets/fonts/kufi-500.ttf
+          weight: 500
+        - asset: assets/fonts/kufi-700.ttf
+          weight: 700
